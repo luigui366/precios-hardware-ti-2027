@@ -1,0 +1,67 @@
+product_id,product,family,date_dt,year,etapa,variant,ram_gb,usd,delta_usd,event,verified
+pi-3-model-b-plus,Raspberry Pi 3 Model B+,boards,2018-03-14,2018,1. Prepandemia (2018-2019),1GB,1.0,35.0,,launch,True
+pi-4,Raspberry Pi 4 Model B,boards,2019-06-24,2019,1. Prepandemia (2018-2019),1GB,1.0,35.0,,launch,True
+pi-4,Raspberry Pi 4 Model B,boards,2019-06-24,2019,1. Prepandemia (2018-2019),2GB,2.0,45.0,,launch,True
+pi-4,Raspberry Pi 4 Model B,boards,2019-06-24,2019,1. Prepandemia (2018-2019),4GB,4.0,55.0,,launch,True
+pi-4,Raspberry Pi 4 Model B,boards,2020-02-27,2020,2. Pandemia (2020-2022),1GB,1.0,35.0,0.0,variant_withdrawn,True
+pi-4,Raspberry Pi 4 Model B,boards,2020-02-27,2020,2. Pandemia (2020-2022),2GB,2.0,35.0,-10.0,cut,True
+pi-4,Raspberry Pi 4 Model B,boards,2020-05-28,2020,2. Pandemia (2020-2022),8GB,8.0,75.0,,launch,True
+cm4,Compute Module 4 (incl. Lite),compute,2020-10-19,2020,2. Pandemia (2020-2022),"1GB, Lite, no wireless",1.0,25.0,,launch,True
+cm4,Compute Module 4 (incl. Lite),compute,2020-10-19,2020,2. Pandemia (2020-2022),"8GB, 32GB eMMC, wireless",8.0,90.0,,launch,True
+pi-400,Raspberry Pi 400 (unit + Personal Computer Kit),boards,2020-11-02,2020,2. Pandemia (2020-2022),Unit (4GB),4.0,70.0,,launch,True
+pi-4,Raspberry Pi 4 Model B,boards,2021-10-20,2021,2. Pandemia (2020-2022),1GB,1.0,35.0,0.0,variant_relaunch,True
+pi-4,Raspberry Pi 4 Model B,boards,2021-10-20,2021,2. Pandemia (2020-2022),2GB,2.0,45.0,10.0,increase,True
+cm4,Compute Module 4 (incl. Lite),compute,2022-12-12,2022,2. Pandemia (2020-2022),"1GB, Lite, no wireless",1.0,30.0,5.0,increase,False
+pi-5,Raspberry Pi 5,boards,2023-09-28,2023,3. Boom IA (2023-2026),8GB,8.0,80.0,,announcement,True
+pi-5,Raspberry Pi 5,boards,2023-09-28,2023,3. Boom IA (2023-2026),4GB,4.0,60.0,,announcement,True
+pi-5,Raspberry Pi 5,boards,2024-08-19,2024,3. Boom IA (2023-2026),2GB,2.0,50.0,,launch,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2024-11-27,2024,3. Boom IA (2023-2026),"2GB, Lite, no wireless",2.0,45.0,,launch,True
+pi-500,Raspberry Pi 500,boards,2024-12-09,2024,3. Boom IA (2023-2026),Unit (8GB),8.0,90.0,,launch,True
+pi-400,Raspberry Pi 400 (unit + Personal Computer Kit),boards,2024-12-09,2024,3. Boom IA (2023-2026),Unit (4GB),4.0,60.0,-10.0,cut,True
+pi-5,Raspberry Pi 5,boards,2025-01-09,2025,3. Boom IA (2023-2026),16GB,16.0,120.0,,launch,True
+pi-500-plus,Raspberry Pi 500+,boards,2025-09-25,2025,3. Boom IA (2023-2026),Unit (16GB),16.0,200.0,,launch,True
+pi-3-model-b-plus,Raspberry Pi 3 Model B+,boards,2025-10-01,2025,3. Boom IA (2023-2026),1GB,1.0,40.0,5.0,increase,True
+pi-500,Raspberry Pi 500,boards,2025-10-01,2025,3. Boom IA (2023-2026),Unit (8GB),8.0,100.0,10.0,increase,True
+pi-5,Raspberry Pi 5,boards,2025-12-01,2025,3. Boom IA (2023-2026),4GB,4.0,70.0,10.0,increase,True
+pi-5,Raspberry Pi 5,boards,2025-12-01,2025,3. Boom IA (2023-2026),8GB,8.0,95.0,15.0,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2025-12-01,2025,3. Boom IA (2023-2026),4GB,4.0,60.0,5.0,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2025-12-01,2025,3. Boom IA (2023-2026),8GB,8.0,85.0,10.0,increase,True
+pi-5,Raspberry Pi 5,boards,2025-12-01,2025,3. Boom IA (2023-2026),1GB,1.0,45.0,,launch,True
+pi-5,Raspberry Pi 5,boards,2025-12-01,2025,3. Boom IA (2023-2026),16GB,16.0,145.0,25.0,increase,True
+pi-5,Raspberry Pi 5,boards,2025-12-01,2025,3. Boom IA (2023-2026),2GB,2.0,55.0,5.0,increase,True
+pi-500-plus,Raspberry Pi 500+,boards,2026-02-02,2026,3. Boom IA (2023-2026),Unit (16GB),16.0,260.0,60.0,increase,False
+pi-5,Raspberry Pi 5,boards,2026-02-02,2026,3. Boom IA (2023-2026),8GB,8.0,125.0,30.0,increase,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2026-02-02,2026,3. Boom IA (2023-2026),"2GB, Lite, no wireless",2.0,55.0,10.0,increase,True
+pi-500,Raspberry Pi 500,boards,2026-02-02,2026,3. Boom IA (2023-2026),Unit (8GB),8.0,130.0,30.0,increase,False
+pi-5,Raspberry Pi 5,boards,2026-02-02,2026,3. Boom IA (2023-2026),4GB,4.0,85.0,15.0,increase,True
+pi-5,Raspberry Pi 5,boards,2026-02-02,2026,3. Boom IA (2023-2026),16GB,16.0,205.0,60.0,increase,True
+pi-5,Raspberry Pi 5,boards,2026-02-02,2026,3. Boom IA (2023-2026),1GB,1.0,45.0,0.0,unchanged,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-02-02,2026,3. Boom IA (2023-2026),1GB,1.0,35.0,0.0,unchanged,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-02-02,2026,3. Boom IA (2023-2026),2GB,2.0,55.0,10.0,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-02-02,2026,3. Boom IA (2023-2026),4GB,4.0,75.0,15.0,increase,True
+pi-5,Raspberry Pi 5,boards,2026-02-02,2026,3. Boom IA (2023-2026),2GB,2.0,65.0,10.0,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-02-02,2026,3. Boom IA (2023-2026),8GB,8.0,115.0,30.0,increase,True
+pi-5,Raspberry Pi 5,boards,2026-04-01,2026,3. Boom IA (2023-2026),8GB,8.0,175.0,50.0,increase,True
+pi-400,Raspberry Pi 400 (unit + Personal Computer Kit),boards,2026-04-01,2026,3. Boom IA (2023-2026),Unit (4GB),4.0,60.0,0.0,unchanged,True
+pi-5,Raspberry Pi 5,boards,2026-04-01,2026,3. Boom IA (2023-2026),16GB,16.0,305.0,100.0,increase,True
+pi-500,Raspberry Pi 500,boards,2026-04-01,2026,3. Boom IA (2023-2026),Unit (8GB),8.0,180.0,50.0,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-04-01,2026,3. Boom IA (2023-2026),8GB,8.0,165.0,50.0,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-04-01,2026,3. Boom IA (2023-2026),4GB,4.0,100.0,25.0,increase,True
+pi-500-plus,Raspberry Pi 500+,boards,2026-04-01,2026,3. Boom IA (2023-2026),Unit (16GB),16.0,410.0,150.0,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-04-01,2026,3. Boom IA (2023-2026),3GB,3.0,83.75,,launch,True
+pi-5,Raspberry Pi 5,boards,2026-04-01,2026,3. Boom IA (2023-2026),4GB,4.0,110.0,25.0,increase,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2026-04-01,2026,3. Boom IA (2023-2026),"2GB, Lite, no wireless",2.0,67.5,12.5,increase,True
+cm4,Compute Module 4 (incl. Lite),compute,2026-04-01,2026,3. Boom IA (2023-2026),"1GB, Lite, no wireless",1.0,41.25,11.25,increase,True
+cm4,Compute Module 4 (incl. Lite),compute,2026-07-01,2026,3. Boom IA (2023-2026),"8GB, Lite, no wireless",8.0,155.0,,current_list,True
+cm4,Compute Module 4 (incl. Lite),compute,2026-07-01,2026,3. Boom IA (2023-2026),"8GB, 64GB eMMC, wireless",8.0,195.0,,current_list,True
+cm4,Compute Module 4 (incl. Lite),compute,2026-07-01,2026,3. Boom IA (2023-2026),"1GB, Lite, no wireless",1.0,41.25,0.0,current_list,True
+cm4,Compute Module 4 (incl. Lite),compute,2026-07-01,2026,3. Boom IA (2023-2026),"2GB, Lite, no wireless",2.0,57.5,,current_list,True
+cm4,Compute Module 4 (incl. Lite),compute,2026-07-01,2026,3. Boom IA (2023-2026),"4GB, Lite, no wireless",4.0,90.0,,current_list,True
+pi-5,Raspberry Pi 5,boards,2026-10-01,2026,3. Boom IA (2023-2026),2GB,2.0,77.5,12.5,increase,True
+pi-4,Raspberry Pi 4 Model B,boards,2026-10-01,2026,3. Boom IA (2023-2026),2GB,2.0,67.5,12.5,increase,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2026-11-01,2026,3. Boom IA (2023-2026),"2GB, Lite, no wireless",2.0,67.5,0.0,current_list,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2026-11-01,2026,3. Boom IA (2023-2026),"16GB, Lite, no wireless",16.0,375.0,,current_list,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2026-11-01,2026,3. Boom IA (2023-2026),"4GB, Lite, no wireless",4.0,100.0,,current_list,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2026-11-01,2026,3. Boom IA (2023-2026),"16GB, 64GB eMMC, wireless",16.0,415.0,,current_list,True
+cm5,Compute Module 5 (incl. CM5 Lite),compute,2026-11-01,2026,3. Boom IA (2023-2026),"8GB, Lite, no wireless",8.0,165.0,,current_list,True
+pi-5,Raspberry Pi 5,boards,2026-11-02,2026,3. Boom IA (2023-2026),16GB,16.0,385.0,80.0,increase,True

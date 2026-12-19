@@ -1,7 +1,0 @@
-indicador,unidad,n,media,mediana,desv_est,q1,q3,minimo,maximo
-Memorias RAM (2018-2024),USD por GB,66,3.25,2.98,1.47,2.28,3.62,1.31,7.12
-CPUs Intel Consumo (2018-2024),USD lanzamiento,10,507.2,521.0,97.63,488.0,589.0,289.0,589.0
-CPUs Intel Eficiencia (2018-2024),PassMark / USD,10,78.01,82.56,30.13,48.66,103.31,38.11,113.69
-Aceleradores IA Data Center (2018-2026),USD lanzamiento,18,18530.5,15000.0,11938.34,11593.5,28750.0,2080.0,43000.0
-GPUs Consumo/Workstation (2018-2026),USD lanzamiento,15,3096.0,1599.0,3424.66,999.5,3474.5,699.0,13250.0
-Placas SBC >=4GB RAM (2018-2026),USD lista,39,149.62,110.0,101.86,82.5,177.5,55.0,415.0

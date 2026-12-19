@@ -1,0 +1,17 @@
+{
+  "ram_prepandemia_mediana_usd_gb": 4.37,
+  "ram_boom_ia_2023_2024_mediana_usd_gb": 1.56,
+  "ram_variacion_pct": -64.3,
+  "cpu_prepandemia_mediana_usd": 488.0,
+  "cpu_boom_ia_mediana_usd": 589.0,
+  "cpu_precio_variacion_pct": 20.7,
+  "cpu_passmark_dolar_pre": 38.11,
+  "cpu_passmark_dolar_ai": 103.9,
+  "cpu_passmark_dolar_variacion_pct": 172.6,
+  "gpu_dc_prepandemia_mediana_usd": 11458.0,
+  "gpu_dc_boom_ia_mediana_usd": 21250.0,
+  "gpu_dc_variacion_pct": 85.5,
+  "sbc_pi4_8gb_inicial_usd": 75.0,
+  "sbc_pi4_8gb_2026_usd": 165.0,
+  "sbc_pi4_8gb_variacion_pct": 120.0
+}
