@@ -29,4 +29,4 @@
 - [x] Estadísticas descriptivas y comparación por etapas generadas por Python (`outputs/*.csv`, `outputs/resumen_estadisticas.json`).
 - [x] 4 visualizaciones generadas por Python en `outputs/` con título, ejes, unidades y fuente.
 - [x] Página estática en `docs/index.html` conectada a `docs/assets/` y citando las 4 fuentes de Kaggle.
-- [ ] Repositorio público en GitHub y despliegue verificado (GitHub Pages / Vercel / Netlify).
+- [x] Repositorio público en GitHub y despliegue verificado (GitHub Pages: https://luigui366.github.io/precios-hardware-ti-2027/).

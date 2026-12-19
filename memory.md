@@ -1,8 +1,8 @@
 # Memoria del Proyecto
 
 ## Estado actual
-- **Etapa actual:** Limpieza, análisis, 4 visualizaciones y página estática `docs/index.html` completadas y verificadas.
-- **Pendiente del usuario:** Subir el repositorio a GitHub, activar GitHub Pages (carpeta `docs/`) o desplegar en Vercel/Netlify, redactar el informe PDF (5–6 páginas) y grabar el video de 2–3 minutos antes del 19/12 a las 11:59 a.m.
+- **Etapa actual:** Proyecto completo publicado en GitHub y GitHub Pages (`200 OK`).
+- **Pendiente del usuario:** Redactar el informe PDF (5–6 páginas) y grabar el video de 2–3 minutos antes del 19/12 a las 11:59 a.m.
 
 ## Decisiones confirmadas
 - **Usuario objetivo:** Gerente encargado de TI (compras de equipos 2027).
@@ -17,12 +17,11 @@
 | Limpieza | Ejecutar `analysis/02_limpiar_datos.py` | 4 CSV limpios en `data/clean/` + conteo antes/después | Completado (66, 10, 33, 66 filas 2018+) |
 | Análisis | Ejecutar `analysis/03_analizar_y_graficar.py` | Tablas CSV/JSON y 4 gráficos PNG en `outputs/` | Completado e inspeccionado visualmente |
 | Web | Verificar `docs/index.html` y `docs/assets/` | Página estática usando solo outputs generados | Completado |
-| Publicación | Subir a GitHub y validar URL pública | Repo y web accesibles sin login | Pendiente (acción del usuario) |
+| Publicación | Subir a GitHub y validar URL pública | Repo y web accesibles sin login | Completado (`https://luigui366.github.io/precios-hardware-ti-2027/`) |
 
 ## Próximo paso concreto
-1. Crear un repositorio público en GitHub y subir esta carpeta (`git init`, `git add .`, `git commit`, `git push`).
-2. Activar **GitHub Pages** apuntando a la rama `main` y carpeta `/docs` (o desplegar `/docs` en Vercel/Netlify) y comprobar el enlace en ventana incógnito.
-3. Redactar el informe PDF (5–6 páginas + portada) y grabar el video (2–3 min) mostrando el rostro.
+1. Redactar el informe PDF (5–6 páginas + portada) con los 5 apartados solicitados y los 2 enlaces verificados.
+2. Grabar el video (2–3 min) mostrando el rostro y subir ambos entregables a ISIL+.
 
 ## Registro de IA (para el apartado 4 del informe)
 | Qué se pidió al agente | Qué aportó el agente | Qué se aceptó o modificó | Cómo se comprobó |
