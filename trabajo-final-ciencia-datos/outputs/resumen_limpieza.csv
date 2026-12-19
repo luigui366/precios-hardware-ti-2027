@@ -1,0 +1,5 @@
+dataset,registros_antes,registros_validos_totales,registros_despues_periodo_2018_plus,duplicados_eliminados,reglas_aplicadas
+Memorias RAM (memory_prices.csv),416,416,66,0,"Conversion de tipos (year, Kbyte, USD), estandarizacion de fecha, calculo de size_gb y usd_per_gb, extraccion DDR, filtro >= 2018."
+CPUs Intel (intel_consumer_cpu_performance.csv),30,30,10,0,"Parseo de launch_date a datetime, validacion numerica de precio y PassMark, deduplicacion por processor_name, filtro >= 2018."
+Aceleradores y GPUs IA (ml_hardware.csv),183,60,33,0,"Eliminacion de 123 filas sin Release price (USD) o fecha, parseo de fecha, conversion de memoria a GB, clasificacion por segmento, filtro >= 2018."
+Placas SBC por capacidad RAM (prices.csv),136,108,66,0,"Estandarizacion de fechas YYYY-MM a YYYY-MM-01, descarte de filas sin precio listado en USD, extraccion de ram_gb, filtro >= 2018 con RAM especificada."

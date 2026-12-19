@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "inicia-tu-proyecto-datos": {
+      "source": "santiagozevallosq/inicia-tu-proyecto",
+      "sourceType": "github",
+      "skillPath": "skills/inicia-tu-proyecto-datos/SKILL.md",
+      "computedHash": "85553ecc36931a756325d30978155cf33059b8c46b33d71b2763e0d5ae4a0219"
+    }
+  }
+}

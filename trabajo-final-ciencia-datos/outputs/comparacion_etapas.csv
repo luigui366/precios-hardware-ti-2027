@@ -1,0 +1,15 @@
+componente,etapa,n,media,mediana,minimo,maximo
+Memorias RAM (USD/GB),1. Prepandemia (2018-2019),21,4.66,4.37,2.81,7.12
+Memorias RAM (USD/GB),2. Pandemia (2020-2022),31,3.04,3.0,2.16,4.06
+Memorias RAM (USD/GB),3. Boom IA (2023-2026),14,1.59,1.56,1.31,2.0
+CPUs Intel Consumo (USD lanzamiento),1. Prepandemia (2018-2019),1,488.0,488.0,488.0,488.0
+CPUs Intel Consumo (USD lanzamiento),2. Pandemia (2020-2022),6,483.83,513.5,289.0,589.0
+CPUs Intel Consumo (USD lanzamiento),3. Boom IA (2023-2026),3,560.33,589.0,503.0,589.0
+Aceleradores IA Data Center (USD),1. Prepandemia (2018-2019),3,8332.0,11458.0,2080.0,11458.0
+Aceleradores IA Data Center (USD),2. Pandemia (2020-2022),5,16550.8,15000.0,2800.0,33600.0
+Aceleradores IA Data Center (USD),3. Boom IA (2023-2026),10,22579.9,21250.0,4299.0,43000.0
+GPUs Workstation/Consumo (USD),1. Prepandemia (2018-2019),4,2624.5,1649.5,899.0,6300.0
+GPUs Workstation/Consumo (USD),2. Pandemia (2020-2022),10,2269.2,1549.0,699.0,6799.0
+GPUs Workstation/Consumo (USD),3. Boom IA (2023-2026),1,13250.0,13250.0,13250.0,13250.0
+Hardware SBC 8GB-16GB RAM (USD),2. Pandemia (2020-2022),2,82.5,82.5,75.0,90.0
+Hardware SBC 8GB-16GB RAM (USD),3. Boom IA (2023-2026),24,194.79,165.0,80.0,415.0
